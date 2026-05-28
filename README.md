@@ -117,3 +117,8 @@ Na podstawie testów zaplanowano następujące poprawki:
 - ponowne testowanie po wprowadzeniu zmian  
 
 Ze względu na brak czasu poprawki nie zostały jeszcze wykonane, ale zostały zaplanowane do kolejnej wersji projektu.
+
+# 1.0
+
+gra dostepna do wykorzystania
+
